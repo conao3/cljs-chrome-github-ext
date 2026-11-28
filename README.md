@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/banner.png" alt="cljs-chrome-github-ext: A Chrome extension that enhances GitHub, written in ClojureScript" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="cljs-chrome-github-ext: A skeleton of a Chrome extension for GitHub in ClojureScript" width="880"></p>
 
-<p align="center"><strong>A Chrome extension that enhances GitHub, written in ClojureScript</strong></p>
+<p align="center"><strong>A skeleton of a Chrome extension for GitHub in ClojureScript</strong></p>
 
 <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/cljs-chrome-github-ext" alt="License"></a> <a href="https://github.com/conao3/cljs-chrome-github-ext/stargazers"><img src="https://img.shields.io/github/stars/conao3/cljs-chrome-github-ext?style=flat" alt="GitHub stars"></a></p>
 
