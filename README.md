@@ -1,4 +1,12 @@
-# cljs-chrome-github-ext
+<p align="center"><img src="docs/assets/banner.png" alt="cljs-chrome-github-ext: A Chrome extension that enhances GitHub, written in ClojureScript" width="880"></p>
+
+<p align="center"><strong>A Chrome extension that enhances GitHub, written in ClojureScript</strong></p>
+
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/cljs-chrome-github-ext" alt="License"></a> <a href="https://github.com/conao3/cljs-chrome-github-ext/stargazers"><img src="https://img.shields.io/github/stars/conao3/cljs-chrome-github-ext?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#installation">Installation</a> | <a href="#development">Development</a> | <a href="#building">Building</a> | <a href="#license">License</a></p>
+
+<h1>cljs-chrome-github-ext</h1>
 
 A Chrome extension for GitHub built with ClojureScript and shadow-cljs.
 
