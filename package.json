@@ -12,7 +12,7 @@
     "pnpm": ">=12.9.0"
   },
   "devDependencies": {
-    "shadow-cljs": "^3.5.14"
+    "shadow-cljs": "^3.5.15"
   },
   "dependencies": {
     "react": "^19.3.1",
